@@ -63,6 +63,5 @@ AI_Assistant_withFlask/
     └── index.html   # Frontend UI
 ```
 
-## Important
-
-Never share or push your `.env` file to GitHub. It is already added to `.gitignore`.
+## Live Demo:
+https://ai-assistant-withflask.onrender.com/

@@ -18,7 +18,7 @@ A simple AI-powered web assistant built with Flask and Groq API. It can answer y
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/AI_Assistant_withFlask.git
+git clone https://github.com/Cherry-Syrina/AI_Assistant_withFlask.git
 cd AI_Assistant_withFlask
 ```
 
